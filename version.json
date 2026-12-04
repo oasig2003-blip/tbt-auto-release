@@ -1,8 +1,8 @@
 {
-  "version": "1.0.7",
-  "url": "https://github.com/oasig2003-blip/tbt-auto-release/releases/download/v1.0.7/Otori_Setup_v1.0.7.exe",
-  "notes": "화면 색 새 단장 (남색 상단·노란 등록 시작 단추·결과 색 진하게)",
-  "sig": "UF2-lhI8pS4CqW0RfJFFuNH-2RK7GRuRYgA6hM33pMCEyQpbLuiSeOwIvSJkbd8xa5UDAw_6O8yH8uQa9fuwAA",
-  "sha256": "05642a49c6fef0d2a49c01543a5db4b385ec0ea840db0e225773aed2bbf15405",
-  "sig2": "pR3tBMrzW-DlPNeRQJrJeKIuRyTFnV6zxmpAJsBIuWvrwqUpl0Jz5ZIfoEUl-1q1PvxSfH6ZaHOksSt73G00DA"
+  "version": "1.0.8",
+  "url": "https://github.com/oasig2003-blip/tbt-auto-release/releases/download/v1.0.8/Otori_Setup_v1.0.8.exe",
+  "notes": "오늘 등록 건수에서 이미 등록된 차량 제외(이미 등록 칸 따로 표시)·한 사진을 두 줄로 잘못 나누던 문제 수정",
+  "sig": "gS5aFkfgdjjJC9rLrDtRbIdxkNV6DXQEfUlVss_BbFC9tAiIxkLh5WJ592CppAQedp_zWwIf2XnSaVabONK8DQ",
+  "sha256": "ffac16131ef7233c7a89886df52bb007aab69dc02461d422925a471800a54cfd",
+  "sig2": "Bxe_OEwJrMMlAJ0acrtnBsk6Z5FtsEBsslVmNjy6YEhpHWMTpR01LzWemBq83dZ15k-LIlzTFGIpJa0InrKVCA"
 }
