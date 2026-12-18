@@ -1,8 +1,8 @@
 {
-  "version": "1.0.9",
-  "url": "https://github.com/oasig2003-blip/tbt-auto-release/releases/download/v1.0.9/Otori_Setup_v1.0.9.exe",
-  "notes": "등록 이력 검색 추가(🔎 등록 이력 / Ctrl+F). 오늘 등록 숫자를 등록 기록 기준으로 변경. 폴더 감시: 인수증이 아닌 사진(휴대폰 자동 백업) 자동 건너뜀, 지금부터 새로 들어오는 사진만 선택 가능. 같은 차종 연번 차량 누락·확인필요 사진 이름 반복 변경·목록 비우기 후 사진 미처리 등 수정",
-  "sig": "qTSRIPAPZ3P7VLIzATWau7mkyYOMOq-mS0k9ktUwznqopcuCYk1Er7wqai8DFanwI8nJTF3eHf8bYAE5lsASDw",
-  "sha256": "2de7ac385a54f6e7a1715bb34ab11077964209cc2044ad25b223ebd1082bb51b",
-  "sig2": "WghApVRtsCfjw78EqFc9PZeeRQAFxrvvT3wECD9tIDPePAvYPQv8YXK2iWXS9LVqy8jas6RLlWArofpRtU1UCg"
+  "version": "1.1.0",
+  "url": "https://github.com/oasig2003-blip/tbt-auto-release/releases/download/v1.1.0/Otori_Setup_v1.1.0.exe",
+  "notes": "번호 인식·목록 불러오기·저장 위치 개선",
+  "sig": "jQ4u0TlFlP3FAk5146_b-aoSgIV_du0zhCg7CFdwq7sZf9iynLQ68skzyNTTJHjRIuqdVS6GEyOnIZR5c8vWAw",
+  "sha256": "3541dff9c5a1179546acfd40ac828a403ca6fe08d62063743b84a315dc9e6489",
+  "sig2": "7RYsbKxE12FGg085efH2LR2hLyzsDSfObgiYW1DUgf_45knQRqEriwzCznW7KqIWlZEPxbr5AvdvYuolhwd3AQ"
 }
