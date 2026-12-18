@@ -1,0 +1,49 @@
+name: 인증키 취소·복구
+
+on:
+  workflow_dispatch:
+    inputs:
+      tb_id:
+        description: "TB 아이디 (예: tb4300)"
+        required: true
+      action:
+        description: "취소 = 사용 중지 / 복구 = 다시 사용"
+        type: choice
+        options: [취소, 복구]
+        default: 취소
+      note:
+        description: "메모 (예: PPF 납품 종료) - 공개 파일에 남으니 업체명·개인정보는 쓰지 마세요"
+        required: false
+        default: ""
+
+permissions:
+  contents: write
+
+concurrency: revoke          # 동시에 두 번 눌러도 차례대로
+
+jobs:
+  revoke:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install cryptography
+      - name: 취소 목록 갱신
+        env:
+          PRIVATE_KEY: ${{ secrets.PRIVATE_KEY }}
+          TB_ID: ${{ inputs.tb_id }}
+          ACT: ${{ inputs.action }}
+          NOTE: ${{ inputs.note }}
+        run: python tools/revoke_key.py --id "$TB_ID" --action "$ACT" --note "$NOTE"
+      - name: 저장
+        env:
+          TB_ID: ${{ inputs.tb_id }}
+          ACT: ${{ inputs.action }}
+        run: |
+          git config user.name "otori-bot"
+          git config user.email "otori-bot@users.noreply.github.com"
+          git add revoked.json
+          git commit -m "$ACT: $TB_ID"
+          git push
