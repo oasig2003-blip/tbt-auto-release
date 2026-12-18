@@ -1,8 +1,8 @@
 {
-  "version": "1.0.8",
-  "url": "https://github.com/oasig2003-blip/tbt-auto-release/releases/download/v1.0.8/Otori_Setup_v1.0.8.exe",
-  "notes": "오늘 등록 건수에서 이미 등록된 차량 제외(이미 등록 칸 따로 표시)·한 사진을 두 줄로 잘못 나누던 문제 수정",
-  "sig": "gS5aFkfgdjjJC9rLrDtRbIdxkNV6DXQEfUlVss_BbFC9tAiIxkLh5WJ592CppAQedp_zWwIf2XnSaVabONK8DQ",
-  "sha256": "ffac16131ef7233c7a89886df52bb007aab69dc02461d422925a471800a54cfd",
-  "sig2": "Bxe_OEwJrMMlAJ0acrtnBsk6Z5FtsEBsslVmNjy6YEhpHWMTpR01LzWemBq83dZ15k-LIlzTFGIpJa0InrKVCA"
+  "version": "1.0.9",
+  "url": "https://github.com/oasig2003-blip/tbt-auto-release/releases/download/v1.0.9/Otori_Setup_v1.0.9.exe",
+  "notes": "등록 이력 검색 추가(🔎 등록 이력 / Ctrl+F). 오늘 등록 숫자를 등록 기록 기준으로 변경. 폴더 감시: 인수증이 아닌 사진(휴대폰 자동 백업) 자동 건너뜀, 지금부터 새로 들어오는 사진만 선택 가능. 같은 차종 연번 차량 누락·확인필요 사진 이름 반복 변경·목록 비우기 후 사진 미처리 등 수정",
+  "sig": "qTSRIPAPZ3P7VLIzATWau7mkyYOMOq-mS0k9ktUwznqopcuCYk1Er7wqai8DFanwI8nJTF3eHf8bYAE5lsASDw",
+  "sha256": "2de7ac385a54f6e7a1715bb34ab11077964209cc2044ad25b223ebd1082bb51b",
+  "sig2": "WghApVRtsCfjw78EqFc9PZeeRQAFxrvvT3wECD9tIDPePAvYPQv8YXK2iWXS9LVqy8jas6RLlWArofpRtU1UCg"
 }
