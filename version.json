@@ -1,8 +1,8 @@
 {
-  "version": "1.1.0",
-  "url": "https://github.com/oasig2003-blip/tbt-auto-release/releases/download/v1.1.0/Otori_Setup_v1.1.0.exe",
-  "notes": "번호 인식·목록 불러오기·저장 위치 개선",
-  "sig": "jQ4u0TlFlP3FAk5146_b-aoSgIV_du0zhCg7CFdwq7sZf9iynLQ68skzyNTTJHjRIuqdVS6GEyOnIZR5c8vWAw",
-  "sha256": "3541dff9c5a1179546acfd40ac828a403ca6fe08d62063743b84a315dc9e6489",
-  "sig2": "7RYsbKxE12FGg085efH2LR2hLyzsDSfObgiYW1DUgf_45knQRqEriwzCznW7KqIWlZEPxbr5AvdvYuolhwd3AQ"
+  "version": "1.1.1",
+  "url": "https://github.com/oasig2003-blip/tbt-auto-release/releases/download/v1.1.1/Otori_Setup_v1.1.1.exe",
+  "notes": "감시 폴더 개선·켤 때 오늘 등록 숫자 표시",
+  "sig": "K0IJoYEwLcZlazU861ZmD-R32Ho8uPJyOFWDSVyl7fsGicOQRw79nDK2lDQby5zeitJWou9BsUjZxybtzgteCw",
+  "sha256": "7105bd0ce0c1b164c5dc09e8bac8b9f9a26e3d5b940ff48abcb3408a41972337",
+  "sig2": "M0rryfGUyjCTXNUN2qJXTFBjj5cVTBsCaVcqtLVuuh4CvuQuqbD_CxNQwddsVd-3lFeXg0E3Pw9RcLjZeYj_AQ"
 }
