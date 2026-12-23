@@ -1,8 +1,8 @@
 {
-  "version": "1.1.1",
-  "url": "https://github.com/oasig2003-blip/tbt-auto-release/releases/download/v1.1.1/Otori_Setup_v1.1.1.exe",
-  "notes": "감시 폴더 개선·켤 때 오늘 등록 숫자 표시",
-  "sig": "K0IJoYEwLcZlazU861ZmD-R32Ho8uPJyOFWDSVyl7fsGicOQRw79nDK2lDQby5zeitJWou9BsUjZxybtzgteCw",
-  "sha256": "7105bd0ce0c1b164c5dc09e8bac8b9f9a26e3d5b940ff48abcb3408a41972337",
-  "sig2": "M0rryfGUyjCTXNUN2qJXTFBjj5cVTBsCaVcqtLVuuh4CvuQuqbD_CxNQwddsVd-3lFeXg0E3Pw9RcLjZeYj_AQ"
+  "version": "1.1.2",
+  "url": "https://github.com/oasig2003-blip/tbt-auto-release/releases/download/v1.1.2/Otori_Setup_v1.1.2.exe",
+  "notes": "가입 승인 시 인증키 없이 정품 전환",
+  "sig": "BEnQRxQ__Qj5Sp7RlNqws0wz3vRnZPziBRqD9ybTkfA2hgWf4yu3nQiOKRFmxN7FaeCBrAOJadm9bmv4XIzqCg",
+  "sha256": "cb3b39e534e439c1c44faa387a8edb03705c3d4e382b2296b0f86817025a28ae",
+  "sig2": "Es_i17Y1EWhVInlpkKD7vLq_VVDsW7W-_MhJCVoEbXeCruEO1vVnpFDa-tfVhVRVkKMR9SbNR6dH1N_sxGIWAA"
 }
